@@ -30,8 +30,8 @@ public class InvoiceTemplate {
     private String name;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "customer_id")
-    private Customer customer; // null = default/global template
+    @JoinColumn(name = "client_id")
+    private Client client; // null = default/global template
 
     @NotBlank(message = "Letterhead configuration is required")
     @Lob

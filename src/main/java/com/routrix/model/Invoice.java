@@ -37,8 +37,8 @@ public class Invoice {
 
     @NotNull(message = "Customer is required")
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "customer_id", nullable = false)
-    private Customer customer;
+    @JoinColumn(name = "client_id", nullable = false)
+    private Client client;
 
     @NotNull(message = "Billing period start is required")
     @Column(name = "billing_period_start", nullable = false)

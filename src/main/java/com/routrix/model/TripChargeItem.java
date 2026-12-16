@@ -33,7 +33,7 @@ public class TripChargeItem {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "customer_id")
-    private Customer customer; // set only for ad-hoc charges not tied to a trip
+    private Client client; // set only for ad-hoc charges not tied to a trip
 
     @NotNull(message = "Charge date is required")
     @Column(name = "charge_date", nullable = false)

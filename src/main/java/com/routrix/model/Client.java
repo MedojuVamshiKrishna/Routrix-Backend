@@ -15,9 +15,9 @@ import java.util.UUID;
 @Getter
 @Setter
 @Entity
-@Table(name = "customers")
+@Table(name = "clients")
 @EntityListeners(AuditingEntityListener.class)
-public class Customer {
+public class Client {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)

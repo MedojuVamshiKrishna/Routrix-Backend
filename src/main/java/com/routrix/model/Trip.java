@@ -36,7 +36,7 @@ public class Trip {
     @NotNull(message = "Customer is required")
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "customer_id", nullable = false)
-    private Customer customer;
+    private Client client;
 
     @NotNull(message = "Ownership type is required")
     @Enumerated(EnumType.STRING)
